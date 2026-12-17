@@ -30,3 +30,4 @@ balli=[int(input("Введите 1 балл: ")), int(input("Введите 2 б
 for ball in range(len(balli)):
     balli[ball]=balli[ball] + 5
 print(balli)
+

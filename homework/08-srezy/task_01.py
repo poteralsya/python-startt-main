@@ -35,3 +35,4 @@ for i in range(6):
     numbers.append(int(input("Введите число: ")))
 result=numbers[0:3]
 print(result)
+

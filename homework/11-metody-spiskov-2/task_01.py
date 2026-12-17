@@ -34,3 +34,4 @@ for i in range(n):
 removed=answers.pop()
 print(f"Убран: {removed}")
 print(answers)
+

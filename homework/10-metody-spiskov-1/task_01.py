@@ -42,3 +42,4 @@ while True:
     c+=1
 print(tovari)
 print("Товаров: ", c)
+

@@ -37,3 +37,4 @@ for n in range(7):
     shag=int(input("Введите кол-во шагов за день: "))
     all+=shag
 print(f"Всего шагов: {all}")
+
